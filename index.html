@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration & Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Student Portal</h1>
+    </div>
+
+    <div class="main-container">
+        
+        <div class="box registration">
+            <h2>Register Course</h2>
+            <form id="regForm">
+                <label>Student Name:</label>
+                <input type="text" id="sName" required>
+
+                <label>Matric Number:</label>
+                <input type="text" id="sMatric" placeholder="e.g. LCU/CS/2023/001" required>
+                
+                <label>Course Code:</label>
+                <input type="text" id="cCode" required>
+
+                <label>Course Title:</label>
+                <input type="text" id="cTitle" required>
+
+                <button type="submit" id="submitBtn">Save Course</button>
+            </form>
+        </div>
+
+        <div class="box course-list">
+            <h2>My Courses</h2>
+            <table id="myTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Matric</th>
+                        <th>Code</th>
+                        <th>Title</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+
+        <div class="box dashboard">
+            <div class="dash-head">
+                <h2>Student Profile (API)</h2>
+                <button id="refreshBtn">Load New User</button>
+            </div>
+            
+            <div id="apiContent">
+                <p id="loadingTxt" style="display:none;">Loading data...</p>
+                <p id="errorTxt" style="display:none; color:red;">Oops! Something went wrong.</p>
+                
+                <div id="profileCard" style="display:none;">
+                    <img id="p_img" src="" alt="Profile Pic">
+                    <h3 id="p_name"></h3>
+                    <p>Email: <span id="p_email"></span></p>
+                    <p>Location: <span id="p_loc"></span></p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+          <div class="developer name">
+           <p>developed by @christopher buchi.</p>
+           </div>
+        <script src="script.js"></script>
+</body>
+</html>
